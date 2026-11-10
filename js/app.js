@@ -64,8 +64,8 @@ const rutas = [
         place: "ACULCO",
         stops: [
             new sc("ADMINISTRATIVO - PRI", 14),
-            new sc("PRI - IXTLAHUACA", 48),
-            new sc("IXTLAHUCA - TERMINAL ATLACOMULCO", 40),
+            new sc("IXTLAHUACA - PRI", 48),
+            new sc("IXTLAHUCA - TERMINAL ATLACOMULCO", 50),
             new sc("TERMINAL DE ATLACOMULCO - ACAMBAY", 25),
             new sc("ACAMBAY - DESVIACIÓN ACULCO", 32),
             new sc("DESVIACIÓN ACULCO - CENTRO ACULCO", 10),
@@ -74,7 +74,7 @@ const rutas = [
             new sc("CENTRO ACULCO - DESVIACIÓN ACULCO", 10),
             new sc("DESVIACIÓN ACULCO - ACAMBAY", 32),
             new sc("ACAMBAY - TERMINAL ATLACOMULCO", 25),
-            new sc("TERMINAL DE ATLACOMULCO - IXTLAHUACA", 40),
+            new sc("TERMINAL DE ATLACOMULCO - IXTLAHUACA", 50),
             new sc("IXTLAHUACA - PRI", 48),
             new sc("PRI - ADMINISTRATIVO", 14)
         ]
@@ -135,9 +135,9 @@ const rutas = [
         place: "ATLACOMULCO	",
         stops: [
             new sc("ADMINISTRATIVO - PRI", 14),
-            new sc("PRI - IXTLAHUACA", 48),
-            new sc("IXTLAHUACA - TERMINAL ATLACOMULCO", 40),
-            new sc("TERMINAL DE ATLACOMULCO - IXTLAHUACA", 40),
+            new sc("IXTLAHUACA - PRI", 48),
+            new sc("IXTLAHUACA - TERMINAL ATLACOMULCO", 50),
+            new sc("TERMINAL DE ATLACOMULCO - IXTLAHUACA", 50),
             new sc("IXTLAHUACA - PRI", 48),
             new sc("PRI - ADMINISTRATIVO", 14)
         ]
@@ -146,7 +146,7 @@ const rutas = [
         place: "IXTLAHUACA",
         stops: [
             new sc("ADMINISTRATIVO - PRI", 14),
-            new sc("PRI - IXTLAHUACA", 48),
+            new sc("IXTLAHUACA - PRI", 48),
             new sc("JUZGADOS IXTLAHUACA - TERMINAL DE IXTLAHUACA", 12),
             new sc("IXTLAHUACA - PRI", 48),
             new sc("PRI - ADMINISTRATIVO", 14)
@@ -156,8 +156,8 @@ const rutas = [
         place: "VALLE DE BRAVO",
         stops: [
             new sc("ADMINISTRATIVO - TERMINAL TOLUCA", 14),
-            new sc("TERMINAL TOLUCA - VALLE DE BRAVO", 153),
-            new sc("VALLE DE BRAVO - TERMINAL DE TOLUCA", 155),
+            new sc("TERMINAL TOLUCA - VALLE DE BRAVO", 165),
+            new sc("VALLE DE BRAVO - TERMINAL DE TOLUCA", 165),
             new sc("TERMINAL TOLUCA - ADMINISTRATIVO", 14)
         ]
     },
@@ -202,6 +202,8 @@ const rutas = [
             new sc("ADMISITRATIVO - PRI", 14),
             new sc("PRI - TERMINAL JILOTEPEC", 192),
             new sc("TERMINAL JILOTEPEC - JUZGADOS JILOTEPEC", 60),
+            new sc("-", 0),
+            new sc("-", 0),
             new sc("JUZGADOS JILOTEPEC - TERMINAL JILOTEPEC", 60),
             new sc("TERMINAL JILOTEPEC - PRI", 192),
             new sc("PRI - ADMINISTRATIVO", 14)
@@ -245,13 +247,13 @@ const rutas = [
         place: "ACAMBAY",
         stops: [
             new sc("ADMINISTRATIVO - PRI", 14),
-            new sc("PRI - IXTLAHUACA", 48),
-            new sc("IXTLAHUCA - TERMINAL ATLACOMULCO", 40),
+            new sc("IXTLAHUACA - PRI", 48),
+            new sc("IXTLAHUCA - TERMINAL ATLACOMULCO", 50),
             new sc("TERMINAL DE ATLACOMULCO - ACAMBAY", 32),
             new sc("ACAMBAY - JUZGADOS ACAMBAY", 0),
             new sc("JUZGADOS ACAMBAY - ACAMBAY", 0),
             new sc("ACAMBAY - TERMINAL ATLACOMULCO", 32),
-            new sc("TERMINAL DE ATLACOMULCO - IXTLAHUACA", 40),
+            new sc("TERMINAL DE ATLACOMULCO - IXTLAHUACA", 50),
             new sc("IXTLAHUACA - PRI", 48),
             new sc("PRI - ADMINISTRATIVO", 14)
         ]
