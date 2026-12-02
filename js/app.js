@@ -229,8 +229,8 @@ const rutas = [
         place: "TEMASCALTEPEC",
         stops: [
             new sc("ADMINISTRATIVO - TERMINAL TOLUCA", 14),
-            new sc("TERMINAL TOLUCA - TEMASCALTEPEC", 129),
-            new sc("TEMASCALTEPEC - TERMINAL TOLUCA", 129),
+            new sc("TERMINAL TOLUCA - TEMASCALTEPEC", 132),
+            new sc("TEMASCALTEPEC - TERMINAL TOLUCA", 132),
             new sc("TERMINAL TOLUCA - ADMINISTRATIVO", 14)
         ]
     },
